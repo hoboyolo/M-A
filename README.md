@@ -30,7 +30,3 @@ Top keywords extracted from deal synopses—such as **'technology'**, **'capital
 ## 📈 Visualizing Market Activity
 
 The project includes an integrated visualization module that generates a bar chart of the most active M&A industries, allowing for quick executive-level interpretation of market trends.
-
----
-
-*Created for DealWatch Analytics | Data source: ISI Markets*
